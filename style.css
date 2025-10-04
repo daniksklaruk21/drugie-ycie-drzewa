@@ -1,0 +1,86 @@
+/* ОСНОВНОЙ ФОН */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffacd; /* Меняйте цвет фона сайта */
+    color: #333;
+}
+
+/* МЕНЮ */
+header {
+    position: fixed;
+    width: 100%;
+    background-color: #f0e68c; /* Меняйте цвет меню */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 15px;
+    margin: 0;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333; /* Меняйте цвет ссылок меню */
+    font-weight: bold;
+}
+
+section {
+    padding: 100px 20px 50px; /* Отступ сверху, чтобы меню не перекрывало */
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* КАРТОЧКИ ПРОДУКЦИИ */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-card {
+    width: calc(50% - 20px);
+    background: #fff8dc; /* Меняйте цвет карточек */
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.share-buttons button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+/* ГАЛЕРЕЯ */
+.gallery img, .gallery video {
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* АДАПТИВ */
+@media (max-width: 768px) {
+    .product-card {
+        width: 100%;
+    }
+    .menu {
+        flex-direction: column;
+    }
+}
+

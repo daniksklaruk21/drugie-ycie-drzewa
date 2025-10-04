@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drugie Zycie Drzewa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Меню -->
+<header>
+    <nav>
+        <ul class="menu">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#gallery">Фото/Видео</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Главная -->
+<section id="home">
+    <h1>Наши изделия</h1>
+    <div class="products">
+        <!-- ПРИМЕР КАРТОЧКИ ПРОДУКЦИИ -->
+        <div class="product-card">
+            <!-- Замените src на путь к своему фото -->
+            <img src="images/product1.jpg" alt="Продукт 1">
+            <!-- Замените название на свой продукт -->
+            <h3>Беседка</h3>
+            <div class="share-buttons">
+                <!-- Кнопка "Поделиться" -->
+                <button onclick="shareProduct('Беседка')">Поделиться</button>
+            </div>
+        </div>
+        <!-- Чтобы добавить новый продукт: скопируйте блок выше и измените фото и название -->
+    </div>
+</section>
+
+<!-- О нас -->
+<section id="about">
+    <h2>О нас</h2>
+    <p>
+        Здесь вы можете написать информацию о своей компании. 
+        Меняйте текст внутри этого тега, чтобы обновлять информацию.
+    </p>
+</section>
+
+<!-- Галерея -->
+<section id="gallery">
+    <h2>Фото и видео</h2>
+    <div class="gallery">
+        <!-- Чтобы добавить фото: -->
+        <!-- <img src="images/новое_фото.jpg" alt="Описание"> -->
+        <img src="images/gallery1.jpg" alt="Галерея 1">
+        <img src="images/gallery2.jpg" alt="Галерея 2">
+
+        <!-- Чтобы добавить видео: -->
+        <!-- <video controls><source src="video/новое_видео.mp4" type="video/mp4"></video> -->
+        <video controls>
+            <source src="video/demo.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
+
+<!-- Контакты -->
+<section id="contact">
+    <h2>Контакты</h2>
+    <form>
+        <input type="text" placeholder="Ваше имя">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Сообщение"></textarea>
+        <button type="submit">Отправить</button>
+    </form>
+
+    <div class="social">
+        <!-- Меняйте ссылки на свои соцсети -->
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
